@@ -1,4 +1,5 @@
 ## BackLog de arquitectura
+
 |ID                      |NOMBRE                        |RESUMEN                                              |
 |------------------------|------------------------------|-----------------------------------------------------|
 |HU001                   |Registro de turistas          |Como turista, quiero poder registrarme en la página web y la app móvil para acceder a información personalizada y guardar mis sitios favoritos.|
@@ -29,7 +30,32 @@ HU001: Registro de turistas
 | ""                 ""                 |- La interfaz debe ser accesible para que sea utilizada por el mayor número de personas, independientemente de sus capacidades y discapacidades.|
 | ""          ""                        |- El usuario registrado tendrá su interfaz de perfil, donde contará con un espacio de  las notificaciones recibidas de los descuentos y su espacio de favoritos.|
 | ""              ""                    |- El usuario Empresa además de tener su propia interfaz puede visualizar el resto de las interfaces. |
-|Prototipo de la informacion| 
+|Prototipo de la información| 
+
+revisión:
+
+|CRITERIO                          |REVISIÓN                        |
+|----------------------------------|--------------------------------|
+|Independiente                     |La funcionalidad de HU es totalmente independiente, no necesita tener implementada otra HU.|
+|Negociable                        |La HU puede ser negociable en el diseño, en cómo se presenta la información (estilo visual).|
+|Valiosa                           |La HU es importante para los usuarios que deseen acceder a ciertos beneficios de usuarios registrados.|
+|Estimable                         |La HU puede ser desarrollada en un tiempo estimado de 24 hrs, aunque podría requerir ajustes que podrían tomar más tiempo o menos tiempo del que está estipulado.|
+|Pequeña                           |*******|
+|Testeable                         |La HU puede ser probada fácilmente en seguridad, funcionalidad y usabilidad, comprobando su correcto despliegue en diferentes dispositivos.|
+
+HU002: Visualización de sitios ecoturístico
+
+|ELEMENTO                           |DESCRIPCIÓN                                         |
+|-----------------------------------|----------------------------------------------------|
+|Visualización de sitios turísticos |Como turista, quiero poder visualizar todos los sitios Ecoturísticos de cada uno de los municipios de Risaralda. Poder observar qué actividades, sitios más representativos|
+|Criterios de aceptación            |- El usuario puede ver mínimo el nombre e imagen del municipio, el cual contará con un botón llamado “descubre más”. al dar click en dicho botón desplegará una modal de información con las actividades más frecuentes y representativas del municipio seleccionado junto con un redireccionamiento a la sección de paquetes .|
+| ""              ""                |La sección debe tener un menú que cuenta con el redireccionamiento a reservas, paquetes, contacto, nosotros. |
+| ""              ""                |El usuario no debe tener ningún tipo de dificultad a la hora de escoger el municipio que desea visualizar.|
+| ""              ""                |La sección debe ser completamente funcional y cómoda visualmente tanto en ordenador como en dispositivo móvil.|
+| ""              ""                |La sección debe contar con accesibilidad para ser utilizada por el mayor número de personas posible, independientemente de sus capacidades y/o discapacidades |
+
+
+
 
 
 ## Impacto en
