@@ -8,8 +8,10 @@ Teniendo en cuenta la profundidad del proyecto y la profundidad de este, se debe
 - Usar buenas practicas en el desarrollo del back-end y el front-end del proyecto.
 
 ### Clonación de repositorio
-
+https://github.com/JuanMaRios/Explore_Risaralda1.git
 
 ### Variables de entorno
+"Por definir"
 
 ### Usos de Docker
+"Por definir"
