@@ -12,9 +12,9 @@ En desarrollo
 ### Stock Tecnológico
 
 ### Participantes
-|Nombre                      |Contacto                                 |Correo                           |
-|----------------------------|-----------------------------------------|---------------------------------|
-|Sebastian Castellanos       |+57 300 8873090                          |sebascastellanos18131@gmail.com  |
-|Luisa Fernanda Jimenez Coy  |+57 323 3835245                          |luisacoy2005@gmail.com           |
-|Juan Manuel Rios Ricaurte   |+57 301 4898507                          |j.rios2@utp.edu.co               |
+|Nombre                      |Contacto                                 |Correo                           |Rol                           |
+|----------------------------|-----------------------------------------|---------------------------------|------------------------------|
+|Sebastian Castellanos       |+57 300 8873090                          |sebascastellanos18131@gmail.com  |Developer Back-end            |
+|Luisa Fernanda Jimenez Coy  |+57 323 3835245                          |luisacoy2005@gmail.com           |Scrum Master                  |
+|Juan Manuel Rios Ricaurte   |+57 301 4898507                          |j.rios2@utp.edu.co               |Developer front-end y product owner |
 
