@@ -42,7 +42,7 @@
 |Pequeña                           |*******|
 |Testeable                         |La HU puede ser probada fácilmente en seguridad, funcionalidad y usabilidad, comprobando su correcto despliegue en diferentes dispositivos.|
 
-HU002: Visualización de sitios ecoturístico
+### HU002: Visualización de sitios ecoturísticos
 
 |ELEMENTO                           |DESCRIPCIÓN                                         |
 |-----------------------------------|----------------------------------------------------|
@@ -63,7 +63,7 @@ HU002: Visualización de sitios ecoturístico
 |Pequeña                    |La HU está acotada y se puede usar sin ningún tipo de interferencia. |
 |Testeable                  |La HU puede ser testeada sin ningún inconveniente utilizando los datos de los municipios y corroborando el correcto despliegue en diferentes dispositivos.|
 
-HU003: Filtro por categoría
+### HU003: Filtro por categoría
 |ELEMENTO                  |DESCRIPCIÓN                                |
 |--------------------------|-------------------------------------------|
 |Filtro por categoria      |Como usuario, quiero poder filtrar los sitios ecoturísticos por categorías (ríos, montañas, senderismo, reservas naturales) para encontrar más rápido lo que busco.|
@@ -73,7 +73,7 @@ HU003: Filtro por categoría
 |--------------------------|-------------------------------------------|
 |Prototipo de la información detallada de los sitios Ecoturísticos|    |
 
-HU004: Búsqueda de sitios
+## HU004: Búsqueda de sitios
 |ELEMENTO                  |DESCRIPCIÓN                                |
 |--------------------------|-------------------------------------------|
 |Geolocalización de sitios |Como usuario, quiero poder filtrar los sitios ecoturísticos por categorías (ríos, montañas, senderismo, reservas naturales) para encontrar más rápido lo que busco.|
@@ -81,7 +81,6 @@ HU004: Búsqueda de sitios
 |""             ""         |Debe ser funcional en cualquier sección en la cual se encuentre el usuario. |
 |Prototipo de la información detallada de los sitios Ecoturísticos|    |
 
-Revisión
 |CRITERIO                  |REVISIÓN                                   |
 |--------------------------|-------------------------------------------|
 |Independiente             |Esta HU es independiente, pero su funcionamiento es un complemento para facilitar las búsquedas que desee el usuario que visite la página. |
@@ -92,7 +91,7 @@ Revisión
 |Testeable                 |La HU puede ser testeada sin ningún inconveniente buscando cualquier tipo de información relacionada a los municipios y lo que los compone.|
 
 
-HU005: Geolocalización de sitios
+### HU005: Geolocalización de sitios
 |ELEMENTO                  |DESCRIPCIÓN                                |
 |--------------------------|-------------------------------------------|
 |Geolocalización de sitios |Como usuario, quiero poder visualizar los sitios ecoturísticos en un mapa interactivo para ubicar su localización exacta y planear mi visita.|
@@ -113,7 +112,7 @@ HU005: Geolocalización de sitios
 |Pequeña                    |La HU está acotada y se puede usar sin ningún tipo de interferencia. |
 |Testeable                  |La HU puede ser testeada sin ningún inconveniente seleccionando el municipio a elección y visualizando el mapa y su utilidad.|
 
-HU006: Detalle del sitio ecoturístico
+### HU006: Detalle del sitio ecoturístico
 |ELEMENTO                   |DESCRIPCIÓN                               |
 |---------------------------|------------------------------------------|
 |Detalle del sitio ecoturístico|Como usuario, quiero poder ver la información detallada de un sitio ecoturístico (horarios, tarifas, recomendaciones) para planificar mejor mi experiencia.|
@@ -138,7 +137,7 @@ HU006: Detalle del sitio ecoturístico
 |Testeable                  |La HU puede ser testeada sin ningún inconveniente seleccionando el municipio a elección y visualizando el mapa y su utilidad junto con la información más relevante del municipio seleccionado.|
 
 
-HU007: Calificación y comentarios
+### HU007: Calificación y comentarios
 |ELEMENTO                   |DESCRIPCIÓN                        |
 |---------------------------|-----------------------------------|
 |Calificación y comentarios |Como turista, quiero poder calificar y dejar comentarios sobre los sitios ecoturísticos que visité para ayudar a otros usuarios a tomar decisiones.| 
@@ -158,7 +157,7 @@ HU007: Calificación y comentarios
 |Pequeña                    |La HU está acotada y se puede usar sin ningún tipo de interferencia.|
 |Testeable                  |La HU puede ser testeada sin ningún inconveniente, por ende el usuario podrá visualizar opiniones y calificaciones de anteriores visitantes.|
 
-HU008: Guardar sitios favoritos
+### HU008: Guardar sitios favoritos
 |ELEMENTO                   |DESCRIPCIÓN                        |
 |---------------------------|-----------------------------------|
 |Guardar sitios favoritos   |Como turista registrado, quiero poder guardar en una lista mis sitios ecoturísticos favoritos para acceder fácilmente a ellos después.|
@@ -179,7 +178,7 @@ HU008: Guardar sitios favoritos
 |Testeable                  |La HU puede ser testeada sin ningún inconveniente, por ende el usuario podrá visualizar opiniones y calificaciones de anteriores visitantes.|
 
 
-HU009: Registro de operadores turísticos
+### HU009: Registro de operadores turísticos
 |ELEMENTO                   |DESCRIPCIÓN                               |
 |---------------------------|------------------------------------------|
 |Registro de operadores turísticos|Como operador turístico, quiero poder registrarme en la plataforma para promocionar los sitios ecoturísticos que administro.|
@@ -198,7 +197,7 @@ HU009: Registro de operadores turísticos
 |Pequeña                    |La HU está acotada y se puede usar sin ningún tipo de interferencia. |
 |Testeable                  |La HU puede ser testeada sin ningún inconveniente, por ende el usuario podrá visualizar opiniones y calificaciones de anteriores visitantes.|
 
-HU010: Publicación de eventos ecoturísticos
+### HU010: Publicación de eventos ecoturísticos
 |ELEMENTO                   |DESCRIPCIÓN                               |
 |---------------------------|------------------------------------------|
 |Publicación de eventos ecoturísticos|Como operador turístico, quiero poder publicar eventos y actividades especiales relacionadas con los sitios ecoturísticos para atraer más visitantes.|
@@ -217,7 +216,7 @@ HU010: Publicación de eventos ecoturísticos
 |Pequeña                    |La HU está acotada y se puede usar sin ningún tipo de interferencia. |
 |Testeable                  |La HU puede ser testeada sin ningún inconveniente, por ende las empresas, emprendedores, podrán funcionar normalmente en la pagina.|
 
-HU011: Compartir sitio en redes sociales
+### HU011: Compartir sitio en redes sociales
 |ELEMENTO                   |DESCRIPCIÓN                               |
 |---------------------------|------------------------------------------|
 |Compartir sitio en redes sociales|Como usuario, quiero poder compartir información de los sitios ecoturísticos directamente en mis redes sociales para invitar a otros a conocerlos.|
@@ -235,7 +234,7 @@ HU011: Compartir sitio en redes sociales
 |Pequeña                    |La HU está acotada y se puede usar sin ningún tipo de interferencia.|
 |Testeable                  |La HU puede ser testeada sin ningún inconveniente, por ende las empresas, emprendedores, podrán funcionar normalmente en la pagina.|
 
-HU012: Notificaciones personalizadas
+### HU012: Notificaciones personalizadas
 |ELEMENTO                   |DESCRIPCIÓN                               |
 |---------------------------|------------------------------------------|
 |Notificaciones personalizadas|Como usuario registrado, quiero recibir notificaciones sobre nuevos sitios, eventos o promociones para estar siempre informado.|
@@ -255,7 +254,7 @@ HU012: Notificaciones personalizadas
 |Pequeña                    |La HU está acotada y se puede usar sin ningún tipo de interferencia. |
 |Testeable                  |La HU puede ser testeada sin ningún inconveniente, por ende las empresas, emprendedores, podrán funcionar normalmente en la pagina.|
 
-HU013: Multiplataforma (Web y Móvil)
+### HU013: Multiplataforma (Web y Móvil)
 |ELEMENTO                   |DESCRIPCIÓN                                 |
 |---------------------------|--------------------------------------------|
 |Multiplataforma (Web y Móvil)|Como usuario, quiero poder acceder a la información desde la página web y la app móvil para mayor comodidad y disponibilidad.|
@@ -274,7 +273,7 @@ HU013: Multiplataforma (Web y Móvil)
 |Pequeña                    |La HU está acotada y se puede usar sin ningún tipo de interferencia. |
 |Testeable                  |La HU puede ser testeada sin ningún inconveniente, por ende las empresas, emprendedores, podrán funcionar normalmente en la página.|
 
-HU014: Accesibilidad e inclusión
+### HU014: Accesibilidad e inclusión
 |ELEMENTO                   |DESCRIPCIÓN                                 |
 |---------------------------|--------------------------------------------|
 |Accesibilidad e inclusión  |Como usuario con discapacidad, quiero que la plataforma sea accesible y fácil de navegar para poder informarme y disfrutar de los sitios ecoturísticos|
@@ -293,7 +292,7 @@ HU014: Accesibilidad e inclusión
 |Pequeña                    |La HU está acotada y se puede usar sin ningún tipo de interferencia. |
 |Testeable                  |La HU puede ser testeada sin ningún inconveniente, por ende las empresas, emprendedores, podrán funcionar normalmente en la página.|
 
-HU015: Estadísticas de visitas
+### HU015: Estadísticas de visitas
 |ELEMENTO                   |DESCRIPCIÓN                                 |
 |---------------------------|--------------------------------------------|
 |Estadísticas de visitas    |Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción..|
