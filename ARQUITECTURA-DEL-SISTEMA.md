@@ -1,5 +1,5 @@
 ### Diagrama de Funcionalidad:
-![Funcionalidad_Proyecto](https://github.com/user-attachments/assets/f7759a25-6cfe-4405-9924-9081c0470906)
+![Funcionalidad_Proyecto](https://github.com/user-attachments/assets/27078f74-fe44-4f04-8fdc-4cc77cbcb12f)
 
 ### Diagrama de navegación:
 ![Navegacion_Proyecto](https://github.com/user-attachments/assets/0f15eb85-e0c5-4767-8dde-9975e97b055a)
