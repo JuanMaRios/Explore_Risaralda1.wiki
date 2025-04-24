@@ -32,7 +32,6 @@
 | ""              ""                    |- El usuario Empresa además de tener su propia interfaz puede visualizar el resto de las interfaces. |
 |Prototipo de la información| 
 
-revisión:
 
 |CRITERIO                          |REVISIÓN                        |
 |----------------------------------|--------------------------------|
