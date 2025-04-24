@@ -20,7 +20,7 @@
 
 
 ## Historias implementadas
-HU001: Registro de turistas
+### HU001: Registro de turistas
 |ELEMENTO                               |DESCRIPCION                                                    |
 |---------------------------------------|---------------------------------------------------------------|
 |Registro de turistas                   |Como turista, quiero poder registrarme en la página web para acceder a información personalizada y guardar mis sitios favoritos.|
@@ -312,10 +312,6 @@ HU015: Estadísticas de visitas
 |Estimable                  |La HU puede ser desarrollada en un tiempo estipulado de 12 horas, si no se requiere de alguna funcionalidad adicional. |
 |Pequeño                    |La HU está acotada y se puede usar sin ningún tipo de interferencia.|
 |Testeable                  |La HU puede ser testeada sin ningún inconveniente, por ende las empresas, emprendedores, podrán funcionar normalmente en la página.|
-
-
-
-
 
 
 ## Impacto en
