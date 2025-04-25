@@ -73,7 +73,7 @@
 |--------------------------|-------------------------------------------|
 |Prototipo de la información detallada de los sitios Ecoturísticos|    |
 
-## HU004: Búsqueda de sitios
+### HU004: Búsqueda de sitios
 |ELEMENTO                  |DESCRIPCIÓN                                |
 |--------------------------|-------------------------------------------|
 |Geolocalización de sitios |Como usuario, quiero poder filtrar los sitios ecoturísticos por categorías (ríos, montañas, senderismo, reservas naturales) para encontrar más rápido lo que busco.|
