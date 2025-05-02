@@ -10,7 +10,7 @@ El sistema de ecoturismo ExploreRisaralda busca no solamente promover el turismo
 En desarrollo
 
 ### Stock Tecnológico
-https://www.figma.com/design/9AivzocXr7ibReis3wdutX/Explora-Risaralda?node-id=68-104&t=zuk8uRifHpbZ6tpN-1
+https://www.figma.com/design/9AivzocXr7ibReis3wdutX/Explora-Risaralda?node-id=68-104&p=f&t=cAd709dfNogfVmd5-0
 
 ### Participantes
 |Nombre                      |Contacto                                 |Correo                           |Rol                           |
